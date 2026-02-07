@@ -1,4 +1,7 @@
 # Cursor Website UI Clone
+## 🔗 Live Demo
+[View Live Website](https://sanghita-seal.github.io/Cursor-DashBoard/)
+
 
 This project is a frontend **UI clone of the Cursor website**, created using **HTML and CSS**.  
 The objective of this project is to practice modern web layout techniques and recreate a real-world product landing page design.
